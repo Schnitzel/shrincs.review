@@ -6,8 +6,8 @@ summary: P2MR_PQC and P2MR_ECC sigversions skip the 201-opcode limit entirely du
 authors:
 - 750999
 agent:
-  tool: bedrock-open-weight-audit
-  model: deepseek.v3.2+qwen.qwen3-coder-next
+  tool: opencode
+  model: ergo
   autonomy: supervised
   operator_reviewed: true
   protocol_version: 0.3.9

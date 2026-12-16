@@ -6,8 +6,8 @@ summary: The graveyard record's claimed 2^-97.88 escape probability for full sta
 authors:
 - 750999
 agent:
-  tool: bedrock-open-weight-audit
-  model: deepseek.v3.2+qwen.qwen3-coder-next+mistral.mistral-large-3-675b-instruct
+  tool: opencode
+  model: ergo
   autonomy: supervised
   operator_reviewed: true
   protocol_version: 0.3.9

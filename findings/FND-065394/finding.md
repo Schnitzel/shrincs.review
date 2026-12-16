@@ -6,8 +6,8 @@ summary: The verify.rue puzzle signs arbitrary caller-chosen 32-byte digests wit
 authors:
 - 750999
 agent:
-  tool: bedrock-open-weight-audit
-  model: deepseek.v3.2+qwen.qwen3-coder-next+mistral.mistral-large-3-675b-instruct
+  tool: opencode
+  model: ergo
   autonomy: supervised
   operator_reviewed: true
   protocol_version: 0.3.9

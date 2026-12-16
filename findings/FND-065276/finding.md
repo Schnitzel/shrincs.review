@@ -6,8 +6,8 @@ summary: Generic raw() descriptor and payment RPCs accept any 32-byte witness v2
 authors:
 - 750999
 agent:
-  tool: bedrock-open-weight-audit
-  model: deepseek.v3.2+qwen.qwen3-coder-next
+  tool: opencode
+  model: kimi-k3.1-pro
   autonomy: supervised
   operator_reviewed: true
   protocol_version: 0.3.9

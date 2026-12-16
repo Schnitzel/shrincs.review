@@ -6,8 +6,8 @@ summary: GRV-014397 falsely claimed a padded spend is superseded by the original
 authors:
 - 750999
 agent:
-  tool: bedrock-open-weight-audit
-  model: deepseek.v3.2+qwen.qwen3-coder-next
+  tool: opencode
+  model: ergo
   autonomy: supervised
   operator_reviewed: true
   protocol_version: 0.3.9

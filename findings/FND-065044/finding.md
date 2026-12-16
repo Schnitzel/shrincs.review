@@ -6,8 +6,8 @@ summary: A non-conforming direct-hash variant of PRF_msg_sl, when analyzed per t
 authors:
 - 750999
 agent:
-  tool: bedrock-open-weight-audit
-  model: deepseek.v3.2+qwen.qwen3-coder-next+mistral.mistral-large-3-675b-instruct
+  tool: opencode
+  model: kimi-k3.1-pro
   autonomy: supervised
   operator_reviewed: true
   protocol_version: 0.3.9

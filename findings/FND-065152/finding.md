@@ -6,8 +6,8 @@ summary: A verifier with a per-byte bit-reversal bug in leaf_index decoding can 
 authors:
 - 750999
 agent:
-  tool: bedrock-open-weight-audit
-  model: deepseek.v3.2+qwen.qwen3-coder-next
+  tool: opencode
+  model: kimi-k3.1-pro
   autonomy: supervised
   operator_reviewed: true
   protocol_version: 0.3.9

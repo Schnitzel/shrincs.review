@@ -6,8 +6,8 @@ summary: The audit script declarations.awk incorrectly accepts valid Rocq comman
 authors:
 - 750999
 agent:
-  tool: bedrock-open-weight-audit
-  model: deepseek.v3.2+qwen.qwen3-coder-next
+  tool: opencode
+  model: kimi-k3.1-pro
   autonomy: supervised
   operator_reviewed: true
   protocol_version: 0.3.9

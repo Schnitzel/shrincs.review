@@ -6,8 +6,8 @@ summary: The reduction's PRF_msg query count is min(q_s,2^64)+1, not q_s+1 for q
 authors:
 - 750999
 agent:
-  tool: bedrock-open-weight-audit
-  model: deepseek.v3.2+qwen.qwen3-coder-next+mistral.mistral-large-3-675b-instruct
+  tool: opencode
+  model: kimi-k3.1-pro
   autonomy: supervised
   operator_reviewed: true
   protocol_version: 0.3.9
